@@ -8,105 +8,119 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-03 14:31+0000\n"
-"PO-Revision-Date: 2018-05-09 16:23-0700\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-01 19:04+0000\n"
+"Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
+"Language-Team: Armenian <https://l10n.elementaryos.org/projects/settings/"
+"desktop-plug-extra/hy/>\n"
 "Language: hy\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.5\n"
 
 #: data/desktop.metainfo.xml.in:10
 msgid "Desktop Settings"
-msgstr ""
+msgstr "Աշխատասեղանի կարգավորումներ"
 
 #: data/desktop.metainfo.xml.in:11
 msgid "Configure the dock, hot corners, and change wallpaper"
-msgstr ""
+msgstr "Կարգավորել Dock-ն և ակտիվ անկյունները, փոխել ետնանկարը"
 
 #: data/desktop.metainfo.xml.in:40
 msgid "elementary, Inc."
-msgstr ""
+msgstr "elementary, Inc."
 
 #: data/desktop.metainfo.xml.in:48 data/desktop.metainfo.xml.in:61
 #: data/desktop.metainfo.xml.in:71 data/desktop.metainfo.xml.in:87
 #: data/desktop.metainfo.xml.in:97 data/desktop.metainfo.xml.in:110
 #: data/desktop.metainfo.xml.in:128 data/desktop.metainfo.xml.in:149
 msgid "Other updates:"
-msgstr ""
+msgstr "Այլ թարմացումներ՝"
 
 #: data/desktop.metainfo.xml.in:50 data/desktop.metainfo.xml.in:64
 #: data/desktop.metainfo.xml.in:74 data/desktop.metainfo.xml.in:90
 #: data/desktop.metainfo.xml.in:99 data/desktop.metainfo.xml.in:116
 #: data/desktop.metainfo.xml.in:134 data/desktop.metainfo.xml.in:152
 msgid "Updated translations"
-msgstr ""
+msgstr "Թարմացված թարգմանություններ"
 
 #: data/desktop.metainfo.xml.in:63
 msgid "Update dock style"
-msgstr ""
+msgstr "Թարմացվել է Dock-ի ոճը"
 
 #: data/desktop.metainfo.xml.in:73
 msgid "Add setting for fullscreen hotcorners"
-msgstr ""
+msgstr "Ավելացվել է լիաէկրան ռեժիմում ակտիվ անկյունների կարգավորում"
 
 #: data/desktop.metainfo.xml.in:89
 msgid "Add setting for scroll to switch workspaces"
-msgstr ""
+msgstr "Ավելացվել է ոլորելով աշխատանքային տարածքները փոխելու կարգավորում"
 
 #: data/desktop.metainfo.xml.in:106
 msgid "New Features:"
-msgstr ""
+msgstr "Նոր հնարավորություններ՝"
 
 #: data/desktop.metainfo.xml.in:108
 msgid "Always Show Scrollbars setting"
-msgstr ""
+msgstr "«Միշտ ցուցադրել ոլորման գոտիները» կարգավորում"
 
 #: data/desktop.metainfo.xml.in:112
 msgid "Redundant labels have been cleaned up on the Appearance tab"
-msgstr ""
+msgstr "«Արտաքին տեսք» ներդիրում հեռացվել են ավելորդ պիտակները"
 
 #: data/desktop.metainfo.xml.in:113
 msgid "The Dim Wallpaper setting has moved to the Appearance tab"
-msgstr ""
+msgstr "«Մգացնել ետնանկարը» կարգավորումը տեղափոխվել է «Արտաքին տեսք» ներդիր"
 
 #: data/desktop.metainfo.xml.in:114
 msgid ""
 "The style selector now shows of a preview of your wallpaper as well as "
 "previewing the dim setting"
 msgstr ""
+"Ոճի ընտրիչն այժմ ցուցադրում է Ձեր ետնանկարի նախադիտումը, ինչպես նաև մգացման "
+"կարգավորման նախադիտումը"
 
 #: data/desktop.metainfo.xml.in:115
 msgid "Improved screen reader accessibility"
-msgstr ""
+msgstr "Բարելավվել է էկրանի ընթերցիչի հասանելիությունը"
 
 #: data/desktop.metainfo.xml.in:130
 msgid "Redesign Dock & Panel settings with helpful description text"
 msgstr ""
+"Dock-ի և վահանակի կարգավորումները վերաձևավորվել են՝ օգտակար նկարագրական "
+"տեքստով"
 
 #: data/desktop.metainfo.xml.in:131
 msgid "Show or hide optional panel indicators"
 msgstr ""
+"Ավելացվել է վահանակի ընտրովի ինդիկատորները ցուցադրելու կամ թաքցնելու "
+"հնարավորություն"
 
 #: data/desktop.metainfo.xml.in:132
 msgid ""
 "Fix translation of slideshow delay value and \"Dim with dark style\" label"
 msgstr ""
+"Շտկվել է սլայդների ցուցադրության ուշացման արժեքի և «Մգացնել մուգ ոճի դեպքում"
+"» պիտակի թարգմանությունը"
 
 #: data/desktop.metainfo.xml.in:133
 msgid ""
 "Fix an issue where wallpapers were not removed when closing System Settings "
 "immediately after"
 msgstr ""
+"Շտկվել է խնդիրը, երբ ետնանկարները չէին հեռացվում, եթե Համակարգի "
+"կարգավորումներն անմիջապես հետո փակվում էին"
 
 #: data/desktop.metainfo.xml.in:145
 msgid "New features:"
-msgstr ""
+msgstr "Նոր հնարավորություններ՝"
 
 #: data/desktop.metainfo.xml.in:147
 msgid "Add an option to dim wallpapers when dark style is active"
 msgstr ""
+"Ավելացվել է մուգ ոճի ակտիվ լինելու դեպքում ետնանկարները մգացնելու ընտրանք"
 
 #: data/desktop.metainfo.xml.in:151
 msgid "Use a more vertical layout in the Text view"
-msgstr ""
+msgstr "«Տեքստ» տեսքում սկսել է օգտագործվել ավելի ուղղահայաց դասավորություն"
