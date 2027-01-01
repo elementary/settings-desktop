@@ -13,7 +13,7 @@ Build-Depends: appstream,
                meson,
                valac (>= 0.26)
 Standards-Version: 4.1.1
-Homepage: https://github.com/elementary/switchboard-plug-pantheon-shell
+Homepage: https://github.com/elementary/settings-desktop
 
 Package: io.elementary.settings.desktop
 Architecture: any
